@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# DESC: Launch the Codex-Helper curses dashboard.
+
+set -euo pipefail
+
+APP_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+exec python3 "$APP_ROOT/app/codex_helper.py" "$@"
